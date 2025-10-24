@@ -1,12 +1,23 @@
-# IT Passport Study
+# IT Passport Notes
 
-This repository contains study notes and exercises for the IT Passport certification.
+ITパスポート試験対策および基礎ITリテラシーの整理ノートです。  
+技術・経営・戦略分野を体系的にまとめ、全体像を把握しました。
 
-## Contents
-- Exam summaries
-- Key concepts in IT management
-- Networking and security basics
-- Practice questions
+---
 
-## Objective
-To pass the IT Passport exam and build foundational IT knowledge.
+## 📘 主な内容
+- ストラテジ系（経営戦略・システム企画）
+- マネジメント系（プロジェクト・サービスマネジメント）
+- テクノロジ系（ネットワーク・セキュリティ・データベース）
+- 試験対策用まとめノート（用語・図表）
+
+---
+
+## ✅ 成果
+- IT全体構造を体系的に理解  
+- 実務で必要なIT基礎用語・仕組みを把握  
+- 技術以外の経営・マネジメント領域にも通じた理解
+
+---
+
+## 📁 構成
